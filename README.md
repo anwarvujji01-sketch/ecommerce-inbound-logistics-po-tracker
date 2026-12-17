@@ -53,7 +53,11 @@ This tracker automates status flags, discrepancy detection, and Weeks of Supply 
 - **Reorder Point (ROP):** `=(Avg_Weekly_Sales * Lead_Time_Weeks) + Safety_Stock`
 
 ---
-
+## Dashboard & Tracker Previews
+![PO Shipment Tracker](screenshots/01_po_shipment_tracker.jpeg)
+![3-Way Reconciliation Engine](screenshots/02_3way_reconciliation.jpeg)
+![Inventory Dashboard & Pivot Table](screenshots/03_inventory_dashboard_pivot.jpeg)
+![Discrepancy Follow-Up Log](screenshots/04_discrepancy_followup_log.jpeg)
 ## Files Included
 - `E-Commerce_Inbound_Logistics_PO_Reconciliation_Tracker.xlsx` — Complete interactive 4-sheet workbook (compatible with Microsoft Excel 365/2021 and Google Sheets).
 - `screenshots/` — Visual previews of the PO Tracker, 3-Way Reconciliation Engine, Inventory Dashboard & Pivot Table, and Discrepancy Follow-Up Log.
