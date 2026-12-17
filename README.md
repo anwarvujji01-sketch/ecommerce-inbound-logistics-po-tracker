@@ -54,7 +54,7 @@ This tracker automates status flags, discrepancy detection, and Weeks of Supply 
 
 ---
 ## Dashboard & Tracker Previews
-![PO Shipment Tracker](ecommerce-inbound-logistics-po-tracker/01_po_shipment_tracker.jpeg)
+![PO Shipment Tracker](01_po_shipment_tracker.jpeg)
 ![3-Way Reconciliation Engine](screenshots/02_3way_reconciliation.jpeg)
 ![Inventory Dashboard & Pivot Table](screenshots/03_inventory_dashboard_pivot.jpeg)
 ![Discrepancy Follow-Up Log](screenshots/04_discrepancy_followup_log.jpeg)
